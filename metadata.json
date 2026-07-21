@@ -1,0 +1,7 @@
+{
+  "name": "CardioAI Assessment",
+  "description": "An AI-powered heart disease risk assessment platform with real-time vitals tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
